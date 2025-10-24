@@ -312,7 +312,7 @@ const Navbar = () => {
         </div>
 
         {isMobileMenuOpen && (
-          <div className="lg:hidden pb-4 border-t border-border">
+          <div className="lg:hidden py-4 border-t border-border mt-4">
             {menuData.map((item) => (
               <div key={item.label} className="py-3">
                 <button
@@ -330,14 +330,14 @@ const Navbar = () => {
                 </button>
 
                 {activeDropdown === item.label && (item.megaMenu || item.submenu) && (
-                  <div className="mt-2 pl-4 space-y-2 border-l border-border">
+                  <div className="mt-2 pl-4 space-y-3 border-l-2 border-primary py-2">
                     {item.megaMenu
                       ? item.megaMenu.sections.flatMap((section) =>
                           section.items.map((subitem) => (
                             <Link
                               key={subitem.label}
                               to={subitem.href}
-                              className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary"
+                              className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary py-1"
                               onClick={() => setIsMobileMenuOpen(false)}
                             >
                               {subitem.icon && <subitem.icon className="w-4 h-4 text-primary" />}
@@ -349,7 +349,7 @@ const Navbar = () => {
                           <Link
                             key={subitem.label}
                             to={subitem.href}
-                            className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary"
+                            className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary py-1"
                             onClick={() => setIsMobileMenuOpen(false)}
                           >
                             {subitem.icon && <subitem.icon className="w-4 h-4 text-primary" />}
