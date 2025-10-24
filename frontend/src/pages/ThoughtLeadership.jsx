@@ -8,7 +8,7 @@ const ThoughtLeadership = () => {
     {
       name: 'Aruna Balupalli',
       title: 'President & Founder, Chairman of the Board',
-      bio: 'Founder of Infer Solutions, Inc. (2002), with a vision to build a world-class IT enterprise focused on value delivery. Holds a master\\'s degree in Computer Science from FTU University, California. Visionary leader driving growth and quality through strong relationships and innovation.',
+      bio: `Founder of Infer Solutions, Inc. (2002), with a vision to build a world-class IT enterprise focused on value delivery. Holds a master's degree in Computer Science from FTU University, California. Visionary leader driving growth and quality through strong relationships and innovation.`,
       image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop',
     },
     {
