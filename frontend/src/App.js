@@ -23,28 +23,26 @@ import IBIM from './pages/services/IBIM';
 import ArtificialIntelligence from './pages/services/ArtificialIntelligence';
 import BigData from './pages/services/BigData';
 
-// Industries
-import Industries from './pages/Industries';
-import CapabilityFramework from './pages/CapabilityFramework';
-import PastExperience from './pages/PastExperience';
-import EnterpriseRelations from './pages/EnterpriseRelations';
-import FinancialReport from './pages/FinancialReport';
+// Placeholder Pages
+import {
+  Industries,
+  CapabilityFramework,
+  PastExperience,
+  EnterpriseRelations,
+  FinancialReport,
+  Products,
+  CaseStudies,
+  Insights,
+  Careers,
+  WhatInferNeeds,
+  FeaturedJobs,
+  WhitePapers,
+} from './pages/PlaceholderPages';
 
 // Products
-import Products from './pages/Products';
 import InferProduct from './pages/products/InferProduct';
 import ISecure from './pages/products/ISecure';
 import RISQ from './pages/products/RISQ';
-import CaseStudies from './pages/CaseStudies';
-
-// Insights
-import Insights from './pages/Insights';
-
-// Careers
-import Careers from './pages/Careers';
-import WhatInferNeeds from './pages/WhatInferNeeds';
-import FeaturedJobs from './pages/FeaturedJobs';
-import WhitePapers from './pages/WhitePapers';
 
 function App() {
   return (
